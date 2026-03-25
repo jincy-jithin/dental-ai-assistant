@@ -1,0 +1,15 @@
+streamlit
+streamlit-webrtc
+langchain
+langchain-huggingface
+langchain-text-splitters
+langchain-community
+langchain-core
+langchain-chroma
+langchain-groq
+sentence-transformers
+faster-whisper
+gtts
+python-dotenv
+audio-recorder-streamlit
+chromadb

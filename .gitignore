@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.env
+.env.local
+.env.*.local
+.DS_Store
+.venv/
+vectorstore/
+*.mp3
+*.wav
